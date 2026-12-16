@@ -1,6 +1,6 @@
 # Hi, I'm Adhishthan Ashok
 <p align="center">
-  <img src="https://c.tenor.com/mC79DY3kMkcAAAAC/tenor.gif" width="250" alt="Animated Project Introduction"/>
+  <img src="https://i.pinimg.com/originals/42/fb/a8/42fba891f5f950f69ab8de1b1f818884.gif" alt="Animated Project Introduction"/>
 </p>
 <h3 align="center">AI & Backend Engineer building LLM agents, RAG systems, and data pipelines</h3>
 
