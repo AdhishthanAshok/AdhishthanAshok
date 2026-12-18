@@ -1,4 +1,5 @@
 # Hi, I'm Adhishthan Ashok
+
 <p align="center">
   <img src="https://i.pinimg.com/originals/42/fb/a8/42fba891f5f950f69ab8de1b1f818884.gif" alt="Animated Project Introduction"/>
 </p>
@@ -6,7 +7,7 @@
 
 ## About Me
 
-- Currently working as an **Artificial Intelligence Engineer** at **RavenCast Labs** (Remote)
+- Currently working as an **Artificial Intelligence Engineer / Project Manager** at **RavenCast Labs** (Remote)
 - Previously worked as a **Software Engineer** at **TecoreLabs**
 - Building production **LLM agents, RAG workflows, real-time data pipelines, and analytics systems**
 - Focused on **Backend Engineering, AI/LLM Systems, and Data Pipelines**
@@ -21,12 +22,14 @@
 ## Experience
 
 **RavenCast Labs | Artificial Intelligence Engineer** — Remote (Oct 2025 – Present)
+
 - Built and deployed **Agent Alfie**, an LLM-powered Solana intelligence platform handling 500+ daily Telegram queries using Python, TypeScript, Node.js, OpenAI function calling, and Jupiter DEX trade execution
 - Engineered multi-step agent workflows with 12+ intent classifications, concurrent API calls, and structured outputs, cutting prompt token usage by ~70%
 - Deployed **TradeVision AI**, an automated chart-processing and analytics platform (GCS, Telegram) cutting manual reporting time by 80%, with PostgreSQL/TypeORM tuning for sub-50ms query latency
 - Built AWS S3/EBS pipelines for Betfair order-book Parquet data and trained LightGBM models cutting short-term price prediction error by 14%, alongside real-time live-score fusion, horse racing signal studies (557 markets), Polymarket vs. Betfair polling, and WebSocket/AMQP football feed benchmarks
 
 **TecoreLabs | Software Engineer** — Remote (Apr 2025 – Sep 2025)
+
 - Built an AI analytics platform (Python, Node.js) for natural-language querying across 20+ enterprise datasets, reducing query turnaround time by 90%
 - Built compliance automation tools mapping organizational evidence across 5 microservices
 - Implemented RBAC across 10+ modules and integrated SMS/email notifications via REST APIs
@@ -50,7 +53,7 @@
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 
-**AI & Data:** 
+**AI & Data:**
 
 ![LLMs](https://img.shields.io/badge/LLMs-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![Tool Calling](https://img.shields.io/badge/Tool_Calling-0078D4?style=for-the-badge&logo=chainlink&logoColor=white)
@@ -93,7 +96,7 @@ GitHub: https://github.com/AdhishthanAshok/Blockchain_Based_Secure_File_Sharing_
 
 ## Publications & Credentials
 
-- Review Paper: *"From Centralized Clouds to Decentralized Solutions: A Blockchain-Based Approach to file Sharing,"* IEEE Xplore (ID: 11070915), OTCON 4.0, 2025
+- Review Paper: _"From Centralized Clouds to Decentralized Solutions: A Blockchain-Based Approach to file Sharing,"_ IEEE Xplore (ID: 11070915), OTCON 4.0, 2025
 - AI Agents & Agentic AI Specialization — Vanderbilt University
 - AWS Fundamentals Certification
 - Machine Learning Specialization — DeepLearning.AI & Stanford Online
